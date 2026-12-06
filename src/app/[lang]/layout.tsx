@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { Geist, Fraunces, Cairo } from "next/font/google";
 import "../globals.css";
 import { getDictionary } from "@/content";
-import { getSiteUrl, person } from "@/content/facts";
+import { berradaDigital, getSiteUrl, person } from "@/content/facts";
 import { LOCALES, LOCALE_META, isLocale } from "@/lib/i18n";
 import { alternatesFor, openGraphFor } from "@/lib/seo";
 import { getWhatsAppLink } from "@/lib/whatsapp";
@@ -86,6 +86,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
             items: [
               { id: "services", label: t.nav.services },
               { id: "realisations", label: t.nav.work },
+              { id: berradaDigital.anchor, label: berradaDigital.name },
               { id: "methode", label: t.nav.method },
               { id: "a-propos", label: t.nav.about },
               { id: "contact", label: t.nav.contact },

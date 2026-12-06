@@ -64,6 +64,10 @@ export const en: Dictionary = {
     viewWork: "See the work",
     viewServices: "Services",
     secondaryAriaLabel: "Quick links",
+    berradaDigital: {
+      tagline: "My digital studio for local businesses · Spain, Portugal, Morocco",
+      cta: "See the demos",
+    },
   },
 
   card: {
@@ -191,6 +195,22 @@ export const en: Dictionary = {
       demo: "Live demo",
       prototype: "Technical prototype",
       rd: "Personal R&D",
+    },
+    berradaDigital: {
+      badge: "Independent product · live",
+      category: "Digital studio for local businesses",
+      summary:
+        "My independent digital product: websites built for local businesses in Spain, Portugal and Morocco — restaurants, shops, hotels, gyms, garages. The public site presents the offers, the process and nine interactive demos by sector.",
+      marketsLabel: "Markets",
+      markets: ["Spain", "Portugal", "Morocco"],
+      highlightsLabel: "On the site",
+      highlights: [
+        "Public site in 4 languages: PT\u00a0·\u00a0ES\u00a0·\u00a0FR\u00a0·\u00a0EN",
+        "9 interactive demos by business sector",
+        "Mobile-first by design",
+        "Domain and data stay in the client’s name",
+      ],
+      cta: "Discover the project",
     },
   },
 

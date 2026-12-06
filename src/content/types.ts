@@ -53,6 +53,18 @@ export interface ProjectText {
   metaDescription: string;
 }
 
+/** Carte « produit indépendant » (BERRADA DIGITAL) de la section Réalisations. */
+export interface FeaturedProductText {
+  badge: string;
+  category: string;
+  summary: string;
+  marketsLabel: string;
+  markets: string[];
+  highlightsLabel: string;
+  highlights: string[];
+  cta: string;
+}
+
 export interface LegalSection {
   heading: string;
   body: string[];
@@ -109,6 +121,8 @@ export interface Dictionary {
     viewWork: string;
     viewServices: string;
     secondaryAriaLabel: string;
+    /** Lien BERRADA DIGITAL du premier écran (sous les actions de contact). */
+    berradaDigital: { tagline: string; cta: string };
   };
   card: {
     metaTitle: string;
@@ -139,6 +153,7 @@ export interface Dictionary {
     roleLabel: string;
     stackLabel: string;
     status: Record<ProjectStatus, string>;
+    berradaDigital: FeaturedProductText;
   };
   projects: Record<ProjectId, ProjectText>;
   method: {

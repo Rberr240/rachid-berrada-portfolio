@@ -6,6 +6,7 @@ import { paths } from "@/lib/paths";
 import { Container } from "@/components/ui/Container";
 import { ContactActions } from "@/components/card/ContactActions";
 import { ShareButton } from "@/components/card/ShareButton";
+import { BerradaDigitalHeroLink } from "@/components/home/BerradaDigital";
 
 /**
  * Portrait = élément LCP. Direction artistique : recadrage paysage léger
@@ -76,6 +77,7 @@ export function Hero({ lang, t, compact = false }: { lang: Locale; t: Dictionary
             {t.person.valueProp}
           </p>
           <ContactActions lang={lang} t={t} />
+          <BerradaDigitalHeroLink t={t} />
           <nav aria-label={t.hero.secondaryAriaLabel} className="flex flex-wrap items-center gap-x-6 gap-y-1">
             {compact ? (
               <a href={paths.home(lang)} className={quickLink}>

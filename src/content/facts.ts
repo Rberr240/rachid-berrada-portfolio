@@ -42,6 +42,17 @@ export function getSiteUrl(): string {
 
 export const SERVICE_IDS: ServiceId[] = ["presence", "automation", "apps", "ai"];
 
+/**
+ * Produit numérique indépendant de Rachid, présenté en tête des réalisations
+ * (carte dédiée, hors `projects` : pas d'étude de cas). `anchor` est la cible
+ * du lien de menu ; le nom de marque est identique dans toutes les langues.
+ */
+export const berradaDigital = {
+  anchor: "berrada-digital",
+  name: "BERRADA DIGITAL",
+  url: "https://berradadigital.netlify.app/",
+} as const;
+
 /** Ordre d'affichage = ordre de preuve : réalisations client d'abord, R&D en dernier. */
 export const projects: ProjectFacts[] = [
   {

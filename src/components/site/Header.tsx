@@ -55,7 +55,10 @@ export function Header({ lang, name, monogram, labels }: { lang: Locale; name: s
           <span className="whitespace-nowrap text-[0.95rem] font-semibold tracking-tight text-fg">{name}</span>
         </Link>
 
-        <nav aria-label={labels.ariaLabel} className="hidden items-center lg:flex">
+        {/* Navigation en ligne dès xl (1280 px) : avec 6 entrées (dont BERRADA DIGITAL),
+            le français et le portugais ne tiennent pas sur une ligne à 1024 px ;
+            entre 1024 et 1279 px, le menu déroulant prend le relais. */}
+        <nav aria-label={labels.ariaLabel} className="hidden items-center xl:flex">
           {labels.items.map((item) => (
             <a key={item.id} href={paths.section(lang, item.id)} className={navLink}>
               {item.label}
@@ -98,7 +101,7 @@ export function Header({ lang, name, monogram, labels }: { lang: Locale; name: s
             aria-expanded={menuOpen}
             aria-controls="mobile-menu"
             onClick={() => setMenuOpen((v) => !v)}
-            className="flex size-11 items-center justify-center rounded-full border border-line-strong text-fg lg:hidden"
+            className="flex size-11 items-center justify-center rounded-full border border-line-strong text-fg xl:hidden"
           >
             {menuOpen ? <X className="size-5" aria-hidden="true" /> : <Menu className="size-5" aria-hidden="true" />}
           </button>
@@ -108,7 +111,7 @@ export function Header({ lang, name, monogram, labels }: { lang: Locale; name: s
       {/* Portail : hors du header (backdrop-filter casserait le position:fixed). */}
       {menuOpen
         ? createPortal(
-            <div id="mobile-menu" className="fixed inset-x-0 top-16 z-40 h-[calc(100dvh-4rem)] overflow-y-auto bg-ink lg:hidden">
+            <div id="mobile-menu" className="fixed inset-x-0 top-16 z-40 h-[calc(100dvh-4rem)] overflow-y-auto bg-ink xl:hidden">
               <nav aria-label={labels.ariaLabel} className="flex flex-col px-4 pt-4">
                 {labels.items.map((item) => (
                   <a

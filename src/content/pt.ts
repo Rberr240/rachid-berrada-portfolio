@@ -66,6 +66,10 @@ export const pt: Dictionary = {
     viewWork: "Ver trabalhos",
     viewServices: "Serviços",
     secondaryAriaLabel: "Acessos rápidos",
+    berradaDigital: {
+      tagline: "O meu estúdio digital para o comércio local · Espanha, Portugal, Marrocos",
+      cta: "Ver as demonstrações",
+    },
   },
 
   card: {
@@ -194,6 +198,22 @@ export const pt: Dictionary = {
       demo: "Demonstração online",
       prototype: "Protótipo técnico",
       rd: "I&D pessoal",
+    },
+    berradaDigital: {
+      badge: "Produto independente · online",
+      category: "Estúdio digital para o comércio local",
+      summary:
+        "O meu produto digital independente: sites pensados para o comércio local em Espanha, Portugal e Marrocos — restaurantes, lojas, hotéis, ginásios, oficinas. O site público apresenta as ofertas, o método e nove demonstrações interativas por setor.",
+      marketsLabel: "Mercados",
+      markets: ["Espanha", "Portugal", "Marrocos"],
+      highlightsLabel: "No site",
+      highlights: [
+        "Site público em 4 línguas: PT\u00a0·\u00a0ES\u00a0·\u00a0FR\u00a0·\u00a0EN",
+        "9 demonstrações interativas por setor de atividade",
+        "Pensado primeiro para o telemóvel",
+        "O domínio e os dados ficam em nome do cliente",
+      ],
+      cta: "Descobrir o projeto",
     },
   },
 

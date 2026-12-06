@@ -65,6 +65,10 @@ export const fr: Dictionary = {
     viewWork: "Voir les réalisations",
     viewServices: "Services",
     secondaryAriaLabel: "Accès rapides",
+    berradaDigital: {
+      tagline: "Mon studio digital pour les commerces locaux · Espagne, Portugal, Maroc",
+      cta: "Voir les démonstrations",
+    },
   },
 
   card: {
@@ -194,6 +198,22 @@ export const fr: Dictionary = {
       demo: "Démonstration en ligne",
       prototype: "Prototype technique",
       rd: "R&D personnelle",
+    },
+    berradaDigital: {
+      badge: "Produit indépendant · en ligne",
+      category: "Studio digital pour les commerces locaux",
+      summary:
+        "Mon produit numérique indépendant : des sites web pensés pour les commerces locaux en Espagne, au Portugal et au Maroc — restaurants, boutiques, hôtels, salles de sport, garages. Le site public présente les offres, la méthode et neuf démonstrations interactives par secteur.",
+      marketsLabel: "Marchés",
+      markets: ["Espagne", "Portugal", "Maroc"],
+      highlightsLabel: "Sur le site",
+      highlights: [
+        "Site public en 4 langues : PT\u00a0·\u00a0ES\u00a0·\u00a0FR\u00a0·\u00a0EN",
+        "9 démonstrations interactives par secteur d’activité",
+        "Pensé d’abord pour le mobile",
+        "Le domaine et les données restent au nom du client",
+      ],
+      cta: "Découvrir le projet",
     },
   },
 

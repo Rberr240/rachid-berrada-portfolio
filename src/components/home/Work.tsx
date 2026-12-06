@@ -8,6 +8,7 @@ import { textLink } from "@/components/ui/styles";
 import { StatusBadge } from "@/components/project/StatusBadge";
 import { PhoneShot } from "@/components/project/PhoneShot";
 import { SectionHead } from "./SectionHead";
+import { BerradaDigital } from "./BerradaDigital";
 
 const secondaryLink = "inline-flex min-h-11 items-center text-fg-muted underline decoration-line-strong underline-offset-4 hover:text-fg";
 
@@ -25,6 +26,8 @@ export function Work({ lang, t }: { lang: Locale; t: Dictionary }) {
     <section id="realisations" aria-labelledby="work-title" className="border-t border-line py-20 sm:py-28">
       <Container>
         <SectionHead id="work-title" title={w.title} intro={w.intro} />
+
+        <BerradaDigital t={t} />
 
         <div className="mt-14 space-y-16 sm:space-y-20">
           {withVisual.map((project) => {
